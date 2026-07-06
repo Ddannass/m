@@ -996,17 +996,16 @@
 
     .gallery-strip{
       display:flex;
-      flex-wrap:wrap;
+      flex-wrap:nowrap;
       justify-content:center;
       gap:12px;
       margin-top:18px;
     }
 
     .gallery-strip img{
-      width:auto;
-      max-width:100%;
+      flex:0 0 calc((100% - 24px) / 3);
+      width:calc((100% - 24px) / 3);
       height:auto;
-      max-height:220px;
       display:block;
       border-radius:4px;
       box-shadow:var(--shadow-soft);
