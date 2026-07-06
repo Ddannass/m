@@ -5,6 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Ирина Александровна — специальный выпуск</title>
 
+  <!-- PWA: добавление на экран "Домой" -->
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Спец. выпуск" />
+  <meta name="theme-color" content="#5A1620" />
+  <meta name="format-detection" content="telephone=no" />
+
+  <!-- Иконка на экране "Домой" -->
+  <link rel="apple-touch-icon" href="icon-180.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="icon-180.png" />
+  <link rel="apple-touch-icon" sizes="167x167" href="icon-167.png" />
+  <link rel="apple-touch-icon" sizes="152x152" href="icon-152.png" />
+  <link rel="apple-touch-icon" sizes="120x120" href="icon-120.png" />
+
   <style>
     :root{
       --bg:#f7f1ea;
@@ -923,7 +937,7 @@
         linear-gradient(180deg, #f5ece2 0%, #efe4cb 100%);
       padding:60px 0 70px;
     }
-    .photo-essay .pad{ max-width:1080px; }
+    .photo-essay .pad{ max-width:1080px; margin-left:auto; margin-right:auto; }
     .photo-essay .kicker{ text-align:center; display:block; margin-bottom:12px; }
     .photo-essay h2{
       text-align:center;
@@ -941,6 +955,8 @@
       position:relative;
       display:block;
       width:100%;
+      margin:0;
+      box-sizing:border-box;
       border-radius:6px;
       overflow:hidden;
       box-shadow:0 30px 60px rgba(48,28,18,.18);
@@ -996,15 +1012,13 @@
 
     .gallery-strip{
       display:flex;
-      flex-wrap:nowrap;
-      justify-content:center;
+      flex-direction:column;
       gap:12px;
       margin-top:18px;
     }
 
     .gallery-strip img{
-      flex:0 0 calc((100% - 24px) / 3);
-      width:calc((100% - 24px) / 3);
+      width:100%;
       height:auto;
       display:block;
       border-radius:4px;
